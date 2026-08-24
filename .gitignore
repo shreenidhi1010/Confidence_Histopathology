@@ -55,3 +55,10 @@ __pycache__/
 *.pth
 *.zip
 *.npy
+
+venv/
+__pycache__/
+.DS_Store
+*.pth
+*.zip
+*.npy
