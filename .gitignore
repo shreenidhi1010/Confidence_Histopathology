@@ -1,0 +1,57 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.venv/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# Dataset
+# =========================
+dataset/Fold1/
+dataset/Fold2/
+dataset/Fold3/
+dataset/Fold 1/
+dataset/fold_1.zip
+dataset/fold_2.zip
+dataset/fold_3.zip
+dataset/*.zip
+
+# =========================
+# Processed Dataset Arrays
+# =========================
+dataset/processed/*.npy
+
+# =========================
+# Model Checkpoints
+# =========================
+models/*.pth
+
+# =========================
+# Temporary / generated junk
+# =========================
+outputs/*.npy
+outputs/*cara_external.py
+outputs/*preprocess_external.py
+outputs/*cara_reliability.py
+dataset/
+
+venv/
+__pycache__/
+.DS_Store
+*.pth
+*.zip
+*.npy
